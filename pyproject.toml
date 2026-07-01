@@ -1,0 +1,17 @@
+[project]
+name = "docker-sock-forward"
+version = "0.1.0"
+description = "SSH tunnel to forward local port to remote Docker socket on Linux servers"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "paramiko>=5.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pyinstaller>=6.0.0",
+]
+
+[project.scripts]
+docker-sock-forward = "main:main"
